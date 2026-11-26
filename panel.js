@@ -63,9 +63,15 @@ async function load() {
     const result = await orca.plugin.request('activity.sessions', {}, { timeoutMs: 6000 })
     if (current !== generation) return
     const selected = session.value
-    session.replaceChildren(...(result.sessions ?? []).map((s) =>
-      new Option(s.title || s.workspace || 'Codex 会话', s.id)))
-    if ([...session.options].some((o) => o.value === selected)) session.value = selected
+    session.replaceChildren(...(result.sessions ?? []).map((s) => {
+      const option = document.createElement('option')
+      option.value = s.id
+      option.textContent = s.title || s.workspace || 'Codex 会话'
+      return option
+    }))
+    session.value = [...session.options].some((o) => o.value === selected)
+      ? selected
+      : session.options[0]?.value ?? ''
     if (!session.value) render({ error: result.error ?? '还没有本机 Codex Chat。' })
     else await update()
   } catch {
