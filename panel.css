@@ -1,0 +1,24 @@
+:root { color-scheme: light dark; font: 13px/1.45 system-ui, sans-serif; }
+body { margin: 14px; color: var(--foreground, CanvasText); background: var(--background, Canvas); }
+header, li { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+h1 { font-size: 16px; margin: 0; }
+header { margin-bottom: 16px; }
+label { display: block; margin-bottom: 5px; }
+select, button { font: inherit; color: inherit; background: var(--card, Canvas); border: 1px solid var(--border, GrayText); border-radius: 6px; padding: 5px 8px; }
+select { width: 100%; }
+button, summary { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--ring, Highlight); outline-offset: 2px; }
+details { border: 1px solid var(--border, GrayText); border-radius: 8px; }
+summary { padding: 9px; overflow-wrap: anywhere; }
+ul { margin: 0; padding: 0 9px; list-style: none; }
+li { padding: 6px 0; border-top: 1px solid var(--border, GrayText); }
+.name { min-width: 0; overflow-wrap: anywhere; }
+.name::before { content: '●'; margin-right: 6px; color: var(--tool-color, GrayText); }
+.read { --tool-color: light-dark(#285bc2, #84b0ff); }
+.search { --tool-color: light-dark(#7144bd, #c3a0ff); }
+.edit { --tool-color: light-dark(#1f794e, #6bdfa5); }
+.command { --tool-color: light-dark(#ad4b03, #ffab68); }
+.web { --tool-color: light-dark(#12687a, #71d0e2); }
+.mcp { --tool-color: light-dark(#a53676, #f59acb); }
+.meta { flex: none; font-size: 12px; font-variant-numeric: tabular-nums; }
+.note, #status { color: var(--muted-foreground, GrayText); font-size: 12px; }

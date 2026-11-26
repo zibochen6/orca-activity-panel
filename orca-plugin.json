@@ -1,0 +1,15 @@
+{
+  "manifestVersion": 2,
+  "execution": "trusted-worker",
+  "id": "codex-activity-panel",
+  "name": "Codex Activity Panel",
+  "version": "0.1.0",
+  "description": "Color-coded Codex tool calls, observed elapsed time and collapsible summaries in the Orca sidebar.",
+  "license": "MIT",
+  "engines": { "orca": ">=1.4.278" },
+  "pluginApi": 1,
+  "main": "worker.mjs",
+  "contributes": {
+    "panels": [{ "id": "activity", "title": "Codex 活动", "icon": "activity", "entry": "panel.html" }]
+  }
+}

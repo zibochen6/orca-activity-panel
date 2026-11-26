@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codex 活动</title>
+<link rel="stylesheet" href="./panel.css">
+<script type="module" src="./panel.js"></script>
+</head>
+<body>
+<header><h1>Codex 活动</h1><button id="refresh" type="button">刷新</button></header>
+<label for="session">本机会话</label>
+<select id="session"><option>正在读取…</option></select>
+<p id="status" role="status"></p>
+<details id="group" hidden>
+  <summary id="summary"></summary>
+  <ul id="calls"></ul>
+</details>
+<p class="note">耗时按面板首次观察到的运行和结束状态计算。历史调用缺少观测时省略耗时。</p>
+</body>
+</html>
